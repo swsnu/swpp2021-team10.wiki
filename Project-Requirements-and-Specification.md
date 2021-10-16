@@ -646,26 +646,4 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
 
 **User Interface Requirements**
 
-![1.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/1.png)
-
-![2.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/2.png)
-
-![3.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/3.png)
-
-![4.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/4.png)
-
-![5.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/5.png)
-
-![6.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/6.png)
-
-![7.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/7.png)
-
-![8.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/8.png)
-
-![9.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/9.png)
-
-![10.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/10.png)
-
-![11.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/11.png)
-
-![Untitled](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/Untitled.png)
+![](https://ifh.cc/g/SG1o39.png https://ifh.cc/g/DmfrzI.png https://ifh.cc/g/FdML0r.png https://ifh.cc/g/PutDkX.png https://ifh.cc/g/cQvYeM.png https://ifh.cc/g/Z1Hhjf.png https://ifh.cc/g/uv7YFY.png https://ifh.cc/g/cKYL8Q.png https://ifh.cc/g/ne94xL.png https://ifh.cc/g/MjpGrW.png)
