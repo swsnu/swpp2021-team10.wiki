@@ -665,5 +665,4 @@ Sprint discussion schedule
 ![10.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/84b6530a-faaa-4c64-90b5-56ef43f5c157/10.png)
 
 ![11.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2a29c834-1f40-448d-9d5e-3de3ab807e37/11.png)
-
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c0011e2c-4ed1-4dad-9c5d-de7cca96eb58/Untitled.png)
