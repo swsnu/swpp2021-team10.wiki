@@ -646,4 +646,13 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
 
 **User Interface Requirements**
 
-![](https://ifh.cc/g/SG1o39.png https://ifh.cc/g/DmfrzI.png https://ifh.cc/g/FdML0r.png https://ifh.cc/g/PutDkX.png https://ifh.cc/g/cQvYeM.png https://ifh.cc/g/Z1Hhjf.png https://ifh.cc/g/uv7YFY.png https://ifh.cc/g/cKYL8Q.png https://ifh.cc/g/ne94xL.png https://ifh.cc/g/MjpGrW.png)
+![](https://ifh.cc/g/SG1o39.png)
+![](https://ifh.cc/g/DmfrzI.png)
+![](https://ifh.cc/g/FdML0r.png)
+![](https://ifh.cc/g/PutDkX.png)
+![](https://ifh.cc/g/cQvYeM.png)
+![](https://ifh.cc/g/Z1Hhjf.png)
+![](https://ifh.cc/g/uv7YFY.png)
+![](https://ifh.cc/g/cKYL8Q.png)
+![](https://ifh.cc/g/ne94xL.png)
+![](https://ifh.cc/g/MjpGrW.png)
