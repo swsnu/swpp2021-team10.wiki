@@ -1,3 +1,5 @@
+# Project Requirements and Specification
+
 **Project Abstract**
 
  Our platform provides overall review services on each webtoon work, and suggests customized recommendations based on user data. By gathering spreaded webtoons over various platforms and supporting detailed division in genres, users can easily search the works they want, write and share their reviews, and get consistent recommendations determined by their own review history on our platform. 
@@ -587,7 +589,7 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     Then the review is deleted
     
 
-Sprint discussion schedule
+**Sprint discussion schedule**
 
 1. Sprint 2
     
@@ -644,25 +646,26 @@ Sprint discussion schedule
 
 **User Interface Requirements**
 
-![1.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1b5df9fc-beed-4d82-a9e8-dc3e094e1316/1.png)
+![1.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/1.png)
 
-![2.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/332856bb-a892-4e22-aea4-6e17e570cdc6/2.png)
+![2.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/2.png)
 
-![3.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/79c2c7be-e924-4d61-bf4f-2d2042fc390a/3.png)
+![3.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/3.png)
 
-![4.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/84301fb3-4bde-42f4-a882-b5f4b95847ff/4.png)
+![4.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/4.png)
 
-![5.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/74752d46-4c2b-4325-88d1-18400d767072/5.png)
+![5.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/5.png)
 
-![6.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/20e1d611-c18b-45ff-8fa6-f40e9072851c/6.png)
+![6.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/6.png)
 
-![7.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8c735950-1d5f-438a-9983-c4c51f845a9b/7.png)
+![7.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/7.png)
 
-![8.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/590b2486-692e-4f86-97f3-30736eaf86a1/8.png)
+![8.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/8.png)
 
-![9.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/581f45e9-05a8-48bd-9c30-df7dbe91438c/9.png)
+![9.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/9.png)
 
-![10.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/84b6530a-faaa-4c64-90b5-56ef43f5c157/10.png)
+![10.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/10.png)
 
-![11.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2a29c834-1f40-448d-9d5e-3de3ab807e37/11.png)
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c0011e2c-4ed1-4dad-9c5d-de7cca96eb58/Untitled.png)
+![11.png](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/11.png)
+
+![Untitled](Project%20Requirements%20and%20Specification%20f5ce8d5de7d14e59a060bd12511e8123/Untitled.png)
