@@ -304,6 +304,31 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     
     Then the user should see the result fits the search condition on "Search" page
     
+- Feature: Search with clicking a genre tag
+    
+    Actors: User
+    
+    Precondition: None
+    
+    Trigger: User clicks a genre tag in other page which has genre tags, except for "Search" page
+    
+    Scenario:
+    
+    feature
+    
+    1. The page shows two search boxes, one is title/artist search box, and the other is genre search box which filled with the clicked tag.
+    2. A Result appear under the search boxes and tags. They will be sorted in order of popularity. The works whose genre includes the tag will be shown.
+    
+    Exceptions: None
+    
+    Acceptance Test:
+    
+    Given the user want to search works
+    
+    When the user clicks the genre tag in any page except for "Search" page
+    
+    Then the user should see the result fits the search condition on "Search" page
+    
 - Feature: Search in "Search" page
     
     Actors: User
@@ -316,11 +341,11 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     
     feature
     
-    1. The page shows two empty search boxes, one is for title, and the other is for genre tag. User can type text to search works. And search result under the boxes shows all works without any condition.
+    1. The page shows two empty search boxes, one is for title, and the other is for genre tag. User can type text to search works. And no result will be shown.
     2. If the user types text in the genre search box, genre tags contain the text will be shown under the box. Whenever the user clicks some genre tag, it moves to inside the genre search box. And the text will be disappeared.
     3. The user can click the delete button on each genre tag to exclude it.
     4. If there is at least one tag in the genre search box, several tags related with the tag will be shown under the box. The user can click them to add to search condition, or type new genre text to search other tags.
-    5. Search results appear under the search boxes and tags. They will be sorted in order of popularity. First, the works whose title includes the text will be shown. And the works whose artist name contains the text will be shown under them. Both two results must include all clicked tags. If there is no result that satisfies this condition, nothing will be shown.
+    5. Search results appear under the search boxes and tags. They will be sorted in order of popularity. First, the works whose title includes the text will be shown. And the works whose artist name contains the text will be shown under them. Both two results must include all clicked tags. If the user filled out only the genre search box, only one row of result will be shown. If there is no result that satisfies this condition, nothing will be shown.
     
     Exceptions: None
     
