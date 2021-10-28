@@ -1,5 +1,8 @@
 # Project Requirements and Specification
 
+**Project Name**
+ Our project name is 'Connectoon'.
+
 **Project Abstract**
 
  Our platform provides overall review services on each webtoon work, and suggests customized recommendations based on user data. By gathering spreaded webtoons over various platforms and supporting detailed division in genres, users can easily search the works they want, write and share their reviews, and get consistent recommendations determined by their own review history on our platform. 
@@ -7,6 +10,7 @@
 **Document Revision History**
 
 Rev. 1.0 2021-10-16 - initial version
+Rev. 1.1 2021-10-28 - user story changed (sprint 2)
 
 **Customer**
 
@@ -41,7 +45,7 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     
     1. The page displays recommended webtoons by various filter
         
-        ex) Most viewed works, most liked works
+        ex) Most liked works, most reviewed works
         
     2. If user clicks the thumbnail or title of each webtoon, the page redirects to "Work Detail" page
     
@@ -53,32 +57,6 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     
     Then the user should see recommended Webtoons
     
-- Feature: See recommended webtoons with user-based filter in main page
-    
-    Actors: Logged in user
-    
-    Precondition: User is logged in
-    
-    Trigger: User accesses to main page
-    
-    Scenario:
-    
-    1. The page displays recommended webtoons by various filter (with comprehensive filter)
-        
-        ex) Prefered-genre based works, user-review-based works, (prefered-drawing-style based works)
-        
-    2. If the user clicks the thumbnail or title of each webtoon, the page redirects to "Work Detail" page
-    
-    Exception: None
-    
-    Acceptance Test:
-    
-    Given the user has been logged in
-    
-    When the user accesses to Main Page
-    
-    Then the user should see recommended webtoons based on user data
-    
 - Feature: See recommended webtoons with user-based filter in "Custom Recommendation" page
     
     Actors: Logged in user
@@ -89,7 +67,7 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     
     Scenario:
     
-    1. The page displays recommended webtoons based on user data (compare to main page, there is no recommendation with comprehensive filter)
+    1. The page displays recommended webtoons based on user data
         
         ex) Prefered-genre based works, User-review-based works, Prefered-drawing-style based works
         
@@ -147,9 +125,10 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     1. The page displays user info
         1. User profile Image
         2. User name
-        3. Favorite genres
-        4. 'Account setting' button
-        5. Works that user reviewed
+        3. User email
+        4. Favorite genres
+        5. 'Account setting' button
+        6. Works that user reviewed
     2. If the user clicks 'Account setting' button, the page redirects to "Account Setting" page
     
     Exception:
@@ -216,7 +195,7 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     
     Exception: 
     
-    1. If the user don't wrote any review, show appropriate text that can guide user to review anything.
+    1. If the user didn't write any review, show appropriate text that can guide user to review anything.
     
     Acceptance test:
     
@@ -285,14 +264,16 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     
     Precondition: None
     
-    Trigger: User types text in the top search box and click a search button
+    Trigger: User types text in the top search box and click a search button. User should put only plain text for title/artist input, and user should put '#' in front of plain text for genre input. 
     
     Scenario:
     
     feature
     
     1. The page shows two search boxes, one is title/artist search box filled with the typed text, and the other is empty genre search box.
-    2. Results appear under the search boxes and tags. They will be sorted in order of popularity. First, the works whose title includes the text will be shown. And the works whose artist name contains the text will be shown under them.
+    2. Results appear under the search boxes and tags. They will be sorted in order of popularity. 
+        1. If user has title/artist input, the genre matching works whose title includes the text will be shown first, and the genre matching works whose artist name contains the text will be shown under them. 
+        2. If user has genre input, the works whose genre includes the tag will be shown.
     
     Exceptions: None
     
@@ -345,7 +326,10 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     2. If the user types text in the genre search box, genre tags contain the text will be shown under the box. Whenever the user clicks some genre tag, it moves to inside the genre search box. And the text will be disappeared.
     3. The user can click the delete button on each genre tag to exclude it.
     4. If there is at least one tag in the genre search box, several tags related with the tag will be shown under the box. The user can click them to add to search condition, or type new genre text to search other tags.
-    5. Search results appear under the search boxes and tags. They will be sorted in order of popularity. First, the works whose title includes the text will be shown. And the works whose artist name contains the text will be shown under them. Both two results must include all clicked tags. If the user filled out only the genre search box, only one row of result will be shown. If there is no result that satisfies this condition, nothing will be shown.
+    5. Search results appear under the search boxes and tags. They will be sorted in order of popularity. 
+        1. If user has title/artist input, the genre matching works whose title includes the text will be shown first, and the genre matching works whose artist name contains the text will be shown under them. 
+        2. If user has no title/artist input but genre input, the works whose genre includes the tag will be shown.
+        3. If user has no input, nothing will be shown. 
     
     Exceptions: None
     
@@ -367,7 +351,7 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     
     Scenario: 
     
-    1. The page displays register form, which contains email, password, and username input. 
+    1. The page displays register form, which contains email, password, username, and favorite tag (at least 1) inputs. 
     2. The user fills out the form, and clicks 'Submit' button. 
     3. The user account information will be created and saved in DB. 
     4. Success message "Account Created" pops up, and the page redirects to "Log In" page.
@@ -407,7 +391,7 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     
     Then a user is logged in and the user can see his/her username on the button which was 'Log In' button. 
     
-- Feature: Show recommendation board in "Recommendation Board" page
+- Feature: Show reviews in "Recommendation Board" page
     
     Actors: User
     
@@ -417,7 +401,7 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     
     Scenario:
     
-    1. The page lists a review sorted received 'Likes'
+    1. The page lists a recently added review which have 'Likes' more than 10
         1. Each review contains Work title, Review title, author, and the content
         2. When the number of 'Likes' is over 10, the most recent review comes to the top.
     2. If the user clicks each Review, the page redirects to "Work Detail" page
@@ -442,7 +426,7 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     
     Scenario:
     
-    1. The page displays Title, author, description, platform, webpage of the work, genre tags, reviews, average score, likes of the reviews
+    1. The page displays Title, author, year, description, platform, webpage of the work, genre tags, reviews, average score, likes of the reviews
     2. The page also displays input(title, content, score) where user can write reviews and ‘confirm’ button.
     
     Exceptions: None
@@ -635,7 +619,7 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     Simple UI design
     
 
-1. Sprint 3
+2. Sprint 3
     
     Feature: See My Account information in "My Page" page
     
@@ -650,7 +634,7 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     Feature: See recommended webtoons with user-based filter in "Custom Recommendation" page
     
 
-1. Sprint 4
+3. Sprint 4
     
     Feature: See reviews that user wrote in "My Reviews" page
     
