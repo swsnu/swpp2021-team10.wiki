@@ -1,7 +1,7 @@
 # Project Requirements and Specification
 
 **Project Name**
- Our project name is 'Connectoon'.
+ : 'Connectoon'
 
 **Project Abstract**
 
@@ -9,7 +9,7 @@
 
 **Document Revision History**
 
-Rev. 1.0 2021-10-16 - initial version
+Rev. 1.0 2021-10-16 - initial version   
 Rev. 1.1 2021-10-28 - user story changed (sprint 2)
 
 **Customer**
