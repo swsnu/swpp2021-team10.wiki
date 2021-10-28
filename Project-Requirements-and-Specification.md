@@ -604,53 +604,50 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     
     Feature: See recommended webtoons with comprehensive filter in main page
     
-    Feature: Show recommendation board in "Recommendation Board" page
+    Feature: Each button in nav bar redirect to each page (ex: Main => Main page)
     
-    Feature: Show work detail in "Work Detail" page
-    
-    Feature: Search with top search box in any page
-    
-    Feature: Search in "Search" page
-    
-    Feature: User Info dropdown in any page
-    
-    Feature: Redirect to the webpage of webtoon
-    
-    Simple UI design
-    
+    UI design
 
+    Frontent setting
+
+    Backend setting
+    
 2. Sprint 3
-    
-    Feature: See My Account information in "My Page" page
-    
-    Feature: Change user data in "Account Setting" page
     
     Feature: Register
     
     Feature: Log in
-    
-    Feature: See recommended webtoons with user-based filter in main page
-    
-    Feature: See recommended webtoons with user-based filter in "Custom Recommendation" page
-    
 
-3. Sprint 4
+    Feature: Show work detail in "Work Detail" page
+
+    Feature: Redirect to the webpage of webtoon in "Work Detail" page
     
+    Feature: Add review in "Work Detail" page
+
+    Feature: Search in "Search" page
+
+    Feature: Show board in "Board" page
+
+    Feature: User Info dropdown in navbar
+    
+3. Sprint 4
+    Feature: See My Account information in "My Page" page
+    
+    Feature: See recommended webtoons with user-based filter in "Recommendation"
+
+    Feature: Change user data in "Account Setting" page
+
     Feature: See reviews that user wrote in "My Reviews" page
     
-    Feature: Modify review in "My Reviews" page
+    Feature: Modify review in "My Reviews", "Work Detail" page
     
-    Feature: Delete review in "My Reviews" page
+    Feature: Delete review in "My Reviews", "Work Detail" page
     
     Feature: Give 'Likes' to review
     
     Feature: Cancel 'Likes' to review
-    
-    Feature: Add review in "Work Detail" page
-    
-    Feature: Modify review in "Work Detail" page
-    
-    Feature: Delete Review in "Work Detail" page
+
+    Feature: Search with top search box in navbar
     
 
 **User Interface Requirements**
