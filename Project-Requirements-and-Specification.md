@@ -5,7 +5,7 @@
 
 **Project Abstract**
 
- <span style="color:red">Our platform provides overall review services on each webtoon work, and suggests customized recommendations based on user data. By gathering spreaded webtoons over various platforms and supporting detailed division in genres, users can easily search the works they want, write and share their reviews, and get consistent recommendations determined by their own review history on our platform. </span>
+ Our platform provides overall review services on each webtoon work, and suggests customized recommendations based on user data. By gathering spreaded webtoons over various platforms and supporting detailed division in genres, users can easily search the works they want, write and share their reviews, and get consistent recommendations determined by their own review history on our platform.
 
 **Document Revision History**
 
