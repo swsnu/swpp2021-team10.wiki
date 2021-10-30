@@ -348,7 +348,631 @@ X
 X
 X
 
+## Endpoint
 
+### user
+
+- POST /users/login/
+    - Request
+        
+        ```json
+        {
+        	"email" : String,
+        	"password" : String
+        }
+        ```
+        
+    - Response
+        - 200 OK
+            
+            ```json
+            { // Simple User
+            	"id" : Int,
+            	"username" : String,
+            	"email" : String,
+            	"profile_image" : String?
+            }
+            ```
+            
+- POST /users/
+    - Request
+        
+        ```json
+        {
+        	"username" : String,
+        	"email" : String,
+        	"password" : String (8자 이상),
+        	"profile_image" : String?,
+        	"tags" : List<Int>? (tag_id)
+        }
+        ```
+        
+    - Response
+        - 201 Created
+            
+            ```json
+            { // User
+            	"id" : Int,
+            	"username" : String,
+            	"email" : String,
+            	"profile_image" : String?
+            }
+            ```
+            
+- GET /users/{user_id}/
+    - Response
+        - 200 OK
+            
+            ```json
+            { // User
+            	"id" : Int,
+            	"username" : String,
+            	"email" : String,
+            	"profile_image" : String?
+            }
+            ```
+            
+- GET /users/me/
+    - Response
+        - 200 OK
+            
+            ```json
+            { // UserInfo
+            	"id" : Int,
+            	"username" : String,
+            	"email" : String,
+            	"profile_image" : String?,
+            	"tags" : [
+            		{ // Tag
+            			"id" : Int,
+            			"name" : String
+            		},
+            	]
+            }
+            ```
+            
+- GET /users/me/reviews/
+    - Response
+        - 200 OK
+            
+            ```json
+            reviews: [
+            	{ // Review
+            		"id" : Int,
+            		"title" : String,
+            		"content" : String,
+            		"score" : String,
+            		"like" : Int,
+            		"work" : { // SimpleWork
+            			"id" : Int,
+            			"title" : String,
+            			"thumbnail_image" : String?,
+            			"platform_id" : Int,
+            			"year" : Int,
+            			"artist" : { // Artist
+            				"id" : Int,
+            				"name" : String
+            			}
+            		},
+            		"user" : { // SimpleUser
+            			"id" : Int,
+            			"username" : String,
+            			"email" : String,
+            			"profile_image" : String
+            		}
+            	},
+            ]
+            ```
+            
+- PATCH /users/me/
+    - Request
+        
+        ```json
+        {
+        	"username" : String?,
+        	"password" : String? (8자 이상),
+        	"profile_image" : String?,
+        	"tags" : List<Int>? (tag_id)
+        }
+        ```
+        
+    - Response
+        - 200 OK
+        
+        ```json
+        { // User
+        	"id" : Int,
+        	"username" : String,
+        	"email" : String,
+        	"profile_image" : String?,
+        	"tags" : [
+        		{ // Tag
+        			"id" : Int,
+        			"name" : String
+        		},
+        	]
+        }
+        ```
+        
+
+### work
+
+- GET /works/{work_id}/
+    - Response
+        - 200 OK
+            
+            ```json
+            { // Work
+            	"id" : Int,
+            	"title" : String,
+            	"description" : String,
+            	"link" : String,
+            	"thumbnail_image" : String,
+            	"platform_id" : Int,
+            	"year" : Int,
+            	"score_sum" : Int,
+            	"review_num" : Int,
+            	"tags" : [
+            		{ // Tag
+            			"id" : Int,
+            			"name" : String
+            		},
+            	],
+            	"artist" : { // Artist
+            		"id" : Int,
+            		"name" : String
+            	}
+            }
+            ```
+            
+- GET /works/{work_id}/reviews/
+    - Response
+        - 200 OK
+            
+            ```json
+            {
+            	reviews : [
+            		{ // Review
+            			"id" : Int,
+            			"title" : String,
+            			"content" : String,
+            			"score" : String,
+            			"like" : Int,
+            			"work" : { // SimpleWork
+            				"id" : Int,
+            				"title" : String,
+            				"thumbnail_image" : String?,
+            				"platform_id" : Int,
+            				"year" : Int,
+            				"artist" : { // Artist
+            					"id" : Int,
+            					"name" : String
+            				}
+            			},
+            			"user" : { // SimpleUser
+            				"id" : Int,
+            				"username" : String,
+            				"email" : String,
+            				"profile_image" : String
+            			}
+            		},
+            	]
+            }
+            ```
+            
+- POST /works/{work_id}/reviews/
+    - Request
+        
+        ```json
+        {
+        	"title" : String,
+        	"content" : String,
+        	"score" : String
+        }
+        ```
+        
+    - Response
+        - 201 Created
+            
+            ```json
+            { // Review
+            	"id" : Int,
+            	"title" : String,
+            	"content" : String,
+            	"score" : String,
+            	"like" : Int,
+            	"work" : { // SimpleWork
+            		"id" : Int,
+            		"title" : String,
+            		"thumbnail_image" : String?,
+            		"platform_id" : Int,
+            		"year" : Int,
+            		"artist" : { // Artist
+            			"id" : Int,
+            			"name" : String
+            		}
+            	},
+            	"user" : { // SimpleUser
+            		"id" : Int,
+            		"username" : String,
+            		"email" : String,
+            		"profile_image" : String
+            	}
+            }
+            ```
+            
+- GET /works/main/
+    - Response
+        - 200 OK
+            
+            ```json
+            {
+            	"worklists" : [
+            		{ // WorkList
+            			"title" : String,
+            			"works" : [
+            				{ // SimpleWork
+            					"id" : Int,
+            					"title" : String,
+            					"thumbnail_image" : String,
+            					"platform_id" : Int,
+            					"year" : Int,
+            					"artist" : { // Artist
+            						"id" : Int,
+            						"name" : String
+            					}
+            				},
+            			]
+            		},
+            	]
+            }
+            ```
+            
+- GET /works/recommend/
+    - Response
+        - 200 OK
+            
+            ```json
+            {
+            	"worklists" : [
+            		{ // WorkList
+            			"title" : String,
+            			"works" : [
+            				{ // SimpleWork
+            					"id" : Int,
+            					"title" : String,
+            					"thumbnail_image" : String,
+            					"platform_id" : Int,
+            					"year" : Int,
+            					"artist" : { // Artist
+            						"id" : Int,
+            						"name" : String
+            					}
+            				},
+            			]
+            		},
+            	]
+            }
+            ```
+            
+- GET /works/search/
+    - Params
+        
+        ```json
+        {
+        	"q" : String,
+        	"tags" : List<Int>
+        }
+        ```
+        
+    - Response
+        - 200 OK
+            
+            ```json
+            {
+            	works: [
+            		{ // Work
+            			"id" : Int,
+            			"title" : String,
+            			"description" : String,
+            			"link" : String,
+            			"thumbnail_image" : String,
+            			"platform_id" : Int,
+            			"year" : Int,
+            			"score_sum" : Int,
+            			"review_num" : Int,
+            			"tags" : [
+            				{ // Tag
+            					"id" : Int,
+            					"name" : String
+            				},
+            			],
+            			"artist" : { // Artist
+            				"id" : Int,
+            				"name" : String
+            			}
+            		},
+            	]
+            }
+            ```
+            
+
+### review
+
+- GET /reviews/{review_id}/
+    - Response
+        - 200 OK
+            
+            ```json
+            { // Review
+            	"id" : Int,
+            	"title" : String,
+            	"content" : String,
+            	"score" : String,
+            	"like" : Int,
+            	"work" : { // SimpleWork
+            		"id" : Int,
+            		"title" : String,
+            		"thumbnail_image" : String?,
+            		"platform_id" : Int,
+            		"year" : Int,
+            		"artist" : { // Artist
+            			"id" : Int,
+            			"name" : String
+            		}
+            	},
+            	"user" : { // SimpleUser
+            		"id" : Int,
+            		"username" : String,
+            		"email" : String,
+            		"profile_image" : String
+            	}
+            }
+            ```
+            
+- PATCH /reviews/{review_id}/
+    - Request
+        
+        ```json
+        {
+        	"title" : String?,
+        	"content" : String?,
+        	"score" : String?
+        }
+        ```
+        
+    - Response
+        - 200 OK
+            
+            ```json
+            { // Review
+            	"id" : Int,
+            	"title" : String,
+            	"content" : String,
+            	"score" : String,
+            	"like" : Int,
+            	"work" : { // SimpleWork
+            		"id" : Int,
+            		"title" : String,
+            		"thumbnail_image" : String?,
+            		"platform_id" : Int,
+            		"year" : Int,
+            		"artist" : { // Artist
+            			"id" : Int,
+            			"name" : String
+            		}
+            	},
+            	"user" : { // SimpleUser
+            		"id" : Int,
+            		"username" : String,
+            		"email" : String,
+            		"profile_image" : String
+            	}
+            }
+            ```
+            
+- DELETE /reviews/{review_id}/
+    - Response
+        - 204 No Content
+- GET /reviews/board/
+    - Response
+        - 200 OK
+            
+            ```json
+            reviews : [
+            	{ // Review
+            		"id" : Int,
+            		"title" : String,
+            		"content" : String,
+            		"score" : String,
+            		"like" : Int,
+            		"work" : { // SimpleWork
+            			"id" : Int,
+            			"title" : String,
+            			"thumbnail_image" : String?,
+            			"platform_id" : Int,
+            			"year" : Int,
+            			"artist" : { // Artist
+            				"id" : Int,
+            				"name" : String
+            			}
+            		},
+            		"user" : { // SimpleUser
+            			"id" : Int,
+            			"username" : String,
+            			"email" : String,
+            			"profile_image" : String
+            		}
+            	},
+            ]
+            ```
+            
+
+### tag
+
+- GET /tags/search/
+    - Params
+        
+        ```json
+        "tags" : List<Int>
+        ```
+        
+    - Response
+        - 200 OK
+            
+            ```json
+            {
+            	"tags" : [
+            		{ // Tag
+            			"id" : Int,
+            			"name" : String
+            		},
+            	]
+            }
+            ```
+            
+
+---
+
+## Schemas
+
+### SimpleUser
+
+```json
+{ // SimpleUser
+	"id" : Int,
+	"username" : String,
+	"email" : String,
+	"profile_image" : String?
+}
+```
+
+### User
+
+```json
+{ // User
+	"id" : Int,
+	"username" : String,
+	"email" : String,
+	"profile_image" : String?,
+	"tags" : [
+		{ // Tag
+			"id" : Int,
+			"name" : String
+		},
+	]
+}
+```
+
+### Artist
+
+```json
+{ // Artist
+	"id" : Int,
+	"name" : String
+}
+```
+
+### SimpleWork
+
+```json
+{ // SimpleWork
+	"id" : Int,
+	"title" : String,
+	"thumbnail_image" : String,
+	"platform_id" : Int,
+	"year" : Int,
+	"artist" : { // Artist
+		"id" : Int,
+		"name" : String
+	}
+}
+```
+
+### Work
+
+```json
+{ // Work
+	"id" : Int,
+	"title" : String,
+	"description" : String,
+	"link" : String,
+	"thumbnail_image" : String,
+	"platform_id" : Int,
+	"year" : Int,
+	"score_sum" : Int,
+	"review_num" : Int,
+	"tags" : [
+		{ // Tag
+			"id" : Int,
+			"name" : String
+		},
+	],
+	"artist" : { // Artist
+		"id" : Int,
+		"name" : String
+	}
+}
+```
+
+### WorkList
+
+```json
+{ // WorkList
+	"title" : String,
+	"works" : [
+		{ // SimpleWork
+			"id" : Int,
+			"title" : String,
+			"thumbnail_image" : String?,
+			"platform_id" : Int,
+			"year" : Int,
+			"artist" : { // Artist
+				"id" : Int,
+				"name" : String
+			}
+		},
+	]
+}
+```
+
+### Review
+
+```json
+{ // Review
+	"id" : Int,
+	"title" : String,
+	"content" : String,
+	"score" : String,
+	"like" : Int,
+	"work" : { // SimpleWork
+		"id" : Int,
+		"title" : String,
+		"thumbnail_image" : String?,
+		"platform_id" : Int,
+		"year" : Int,
+		"artist" : { // Artist
+			"id" : Int,
+			"name" : String
+		}
+	},
+	"user" : { // SimpleUser
+		"id" : Int,
+		"username" : String,
+		"email" : String,
+		"profile_image" : String
+	}
+}
+```
+
+### Tag
+
+```json
+{ // Tag
+	"id" : Int,
+	"name" : String
+}
+```
 
 
 Implementation plan
