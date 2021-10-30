@@ -5,19 +5,18 @@ Members
 김경서, 박재현, 이승민, 허수현
 
 System Architecture
-
+![](https://ifh.cc/g/iuLQ7u.png)
 
 Model
+![](https://ifh.cc/g/o6q6x7.jpg)
 
 This is the structure of Django models the service will use.
 
 View
 The UI of our project is as below.
 
-
-
-<Main page>
-<Recommendation Page>
+|![](https://ifh.cc/g/C3a4bZ.jpg)|![](https://ifh.cc/g/2pnXt0.png)|
+|<Main page>|<Recommendation Page>|
 
 
 <Work detail page before reviewed>
