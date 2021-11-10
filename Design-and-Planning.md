@@ -996,7 +996,15 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 ```json
 { // Tag
 	"id" : Int,
-	"name" : String
+	"name" : String,
+	"relates" : [
+		  { // tag
+			"name": Int,
+			"name": String,
+			"prior": Boolean
+	          },
+	],
+	"prior": Boolean
 }
 ```
 
