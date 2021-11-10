@@ -1,7 +1,8 @@
 # Design and Planning   
 Project Name : 'Connectoon'   
 Rev.1.0. 2021-10-23 initial version   
-Rev.1.1. 2021-11-09 changes on id & classname & tag names of frontend design
+Rev.1.1. 2021-11-09 changes on id & classname & tag names of frontend design   
+Rev.1.2. 2021-11-10 changes on tags & works/search backend api design
    
 ## Members   
 김경서, 박재현, 이승민, 허수현   
@@ -702,7 +703,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             			"thumbnail_image" : String,
             			"platform_id" : Int,
             			"year" : Int,
-            			"score_sum" : Int,
+            			"score_avg" : Float,
             			"review_num" : Int,
             			"tags" : [
             				{ // Tag
@@ -710,7 +711,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             					"name" : String
             				},
             			],
-            			"artist" : { // Artist
+            			"artists" : { // Artist
             				"id" : Int,
             				"name" : String
             			}
@@ -837,7 +838,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
     - Params
         
         ```json
-        "tags" : List<Int>
+        "tags" : String
         ```
         
     - Response
@@ -848,7 +849,9 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             	"tags" : [
             		{ // Tag
             			"id" : Int,
-            			"name" : String
+            			"name" : String,
+            			"related": Array<Int>,
+            			"prior": Boolean
             		},
             	]
             }
