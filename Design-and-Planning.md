@@ -536,8 +536,8 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             	"platform_id" : Int,
             	"year" : Int,
             	"score_avg" : Float,
-            	"tags" : [String],
-            	"artists" : [String],
+            	"tags" : String[], // tag names
+            	"artists" : String[], // artist names
             }
             ```
             
@@ -635,7 +635,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             					"year" : Int,
             					"completion" : Bool,
             					"score_avg" : Float,
-            					"artists" : [String],
+            					"artists" : String[], // artist names
             				},
             			]
             		},
