@@ -3,6 +3,7 @@ Project Name : 'Connectoon'
 Rev.1.0. 2021-10-23 initial version   
 Rev.1.1. 2021-11-09 changes on id & classname & tag names of frontend design   
 Rev.1.2. 2021-11-10 changes on tags & works/search backend api design
+Rev.1.3. 2021-11-11 changes on classname of frontend design
    
 ## Members   
 김경서, 박재현, 이승민, 허수현   
@@ -127,7 +128,7 @@ Below is the controller design.
 #### Frontend Components   
 There are components and subcomponents. In the below diagram, each JSX tag specification is in a form of {id} : {component name} for normal html elements in each Component and NavBar Subcomponent. On the other hand, it is in a form of {classname} : {component name} for the rest of Subcomponents in other (sub)component and normal html elements in each Subcomponent, since subcomponents can be reused many times in same page.   
    
-![](https://ifh.cc/g/psVCrb.jpg)   
+![](https://ifh.cc/g/cWIe4e.jpg)   
    
 #### Frontend Relations   
 ![](https://ifh.cc/g/DTVja4.jpg)   
