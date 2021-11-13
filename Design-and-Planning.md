@@ -3,7 +3,7 @@ Project Name : 'Connectoon'
 Rev.1.0. 2021-10-23 initial version   
 Rev.1.1. 2021-11-09 changes on id & classname & tag names of frontend design   
 Rev.1.2. 2021-11-10 changes on tags & /works/search backend api design  
-Rev.1.3. 2021-11-11 changes on classname of frontend design, changes on /works/id & /works/main backend api
+Rev.1.3. 2021-11-11 changes on classname of frontend design, changes on /works/id & /works/main backend api  
 Rev.1.4. 2021-11-13 adding on API - users email & username duplication check
    
 ## Members   
