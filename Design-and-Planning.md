@@ -4,7 +4,7 @@ Rev.1.0. 2021-10-23 initial version
 Rev.1.1. 2021-11-09 changes on id & classname & tag names of frontend design   
 Rev.1.2. 2021-11-10 changes on tags & /works/search backend api design  
 Rev.1.3. 2021-11-11 changes on classname of frontend design, changes on /works/id & /works/main backend api  
-Rev.1.4. 2021-11-13 adding on API - users email & username duplication check
+Rev.1.4. 2021-11-13 adding on API - users email & username duplication check & works
    
 ## Members   
 김경서, 박재현, 이승민, 허수현   
@@ -585,10 +585,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             				"thumbnail_image" : String?,
             				"platform_id" : Int,
             				"year" : Int,
-            				"artist" : { // Artist
-            					"id" : Int,
-            					"name" : String
-            				}
+            				"artist" : String[] // user names
             			},
             			"user" : { // SimpleUser
             				"id" : Int,
@@ -628,10 +625,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             		"thumbnail_image" : String?,
             		"platform_id" : Int,
             		"year" : Int,
-            		"artist" : { // Artist
-            			"id" : Int,
-            			"name" : String
-            		}
+            		"artist" : String[] // artist names
             	},
             	"user" : { // SimpleUser
             		"id" : Int,
@@ -684,10 +678,9 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             					"thumbnail_image" : String,
             					"platform_id" : Int,
             					"year" : Int,
-            					"artist" : { // Artist
-            						"id" : Int,
-            						"name" : String
-            					}
+            					"completion" : Bool,
+            					"score_avg" : Float,
+            					"artists" : String[], // artist names
             				},
             			]
             		},
