@@ -4,8 +4,8 @@ Rev.1.0. 2021-10-23 initial version
 Rev.1.1. 2021-11-09 changes on id & classname & tag names of frontend design   
 Rev.1.2. 2021-11-10 changes on tags & /works/search backend api design  
 Rev.1.3. 2021-11-11 changes on classname of frontend design, changes on /works/id & /works/main backend api  
-Rev.1.4. 2021-11-13 adding on API - users email & username duplication check & works   
-Rev.1.5. 2021-11-13 changes on tags & /works/search backend api design   
+Rev.1.4. 2021-11-13 adding on API - users email & username duplication check & works & tags  
+Rev.1.5. 2021-11-13 changes on redundant callbacks of components
    
 ## Members   
 김경서, 박재현, 이승민, 허수현   
@@ -130,15 +130,14 @@ Below is the controller design.
 #### Frontend Components   
 There are components and subcomponents. In the below diagram, each JSX tag specification is in a form of {id} : {component name} for normal html elements in each Component and NavBar Subcomponent. On the other hand, it is in a form of {classname} : {component name} for the rest of Subcomponents in other (sub)component and normal html elements in each Subcomponent, since subcomponents can be reused many times in same page.   
    
-![](https://ifh.cc/g/cWIe4e.jpg)   
+![](https://ifh.cc/g/GHUVNs.jpg)   
    
 #### Frontend Relations   
-![](https://ifh.cc/g/DTVja4.jpg)   
+![](https://ifh.cc/g/pZsz1Y.jpg)   
    
 #### Frontend Algorithms   
 #### Components   
-#### 1. App   
-- onClickMain(): Redirect to “Main” page.   
+#### 1. App      
 - onTriggerSearch(): Redirect to “Search” page with text in search-input.   
 - onClickLogin(): Redirect to “Login” page.   
 - onClickUsername(): Show a dropdown component.   
@@ -158,8 +157,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 - onClickWork(): Redirect to “Work Detail” page of clicked work.   
 - onClickWorksMore(): Show more works result.   
    
-#### 4. WorkDetail   
-- onClickLink(): Redirect to webtoon page.   
+#### 4. WorkDetail     
 - onClickTag(): Redirect to “Search” page and add clicked tag into search filter.   
 - onClickReviewConfirm(): Submit inputs of WriteReview component.   
 - onClickReviewMore(): Show DetailReview component of clicked review.   
@@ -219,7 +217,6 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
    
 #### Subcomponents   
 #### 1. NavBar   
-- onClickMain(): Redirect to “Main” page.   
 - onTriggerSearch(): Redirect to “Search” page with text in search-input.   
 - onClickLogin(): Redirect to “Login” page.   
 - onClickUsername(): Show a dropdown component.   
@@ -234,8 +231,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 - onClickWork(): Redirect to “Work Detail” page of clicked work.   
 - onClickWorksMore(): Show more works.   
    
-#### 4. Workinfo   
-- onClickLink(): Redirect to webtoon page.   
+#### 4. Workinfo    
 - onClickTag(): Redirect to “Search” page and add clicked tag into search filter.   
    
 #### 5. WriteReview   
