@@ -1041,14 +1041,6 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
     <td></td>
   </tr>
   <tr>
-    <td>Main</td>
-    <td>See recommended webtoons with comprehensive filter</td>
-    <td>3</td>
-    <td>120</td>
-    <td>김경서</td>
-    <td> </td>
-  </tr>
-  <tr>
     <td rowspan="8">3</td>
     <td>Register</td>
     <td>Register and redirect to Login page</td>
@@ -1056,6 +1048,14 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
     <td>160</td>
     <td>이승민</td>
     <td> Upload photo</td>
+  </tr>
+  <tr>
+    <td>Main</td>
+    <td>See recommended webtoons with comprehensive filter</td>
+    <td>3</td>
+    <td>120</td>
+    <td>김경서</td>
+    <td> </td>
   </tr>
   <tr>
     <td>Work detail</td>
