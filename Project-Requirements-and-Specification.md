@@ -10,7 +10,7 @@
 **Document Revision History**
 
 Rev. 1.0 2021-10-16 - initial version   
-Rev. 1.1 2021-10-28 - user story, sprint schedule changed (sprint 2)
+Rev. 1.1 2021-10-28 - user story, sprint schedule changed (sprint 2)   
 Rev. 1.2 2021-11-13 - user stories on "Search" changed   
 
 **Customer**
