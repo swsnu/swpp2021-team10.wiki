@@ -11,6 +11,7 @@
 
 Rev. 1.0 2021-10-16 - initial version   
 Rev. 1.1 2021-10-28 - user story, sprint schedule changed (sprint 2)
+Rev. 1.2 2021-11-13 - user stories on "Search" changed   
 
 **Customer**
 
@@ -297,7 +298,7 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     
     feature
     
-    1. The page shows two search boxes, one is title/artist search box, and the other is genre search box which filled with the clicked tag.
+    1. The page shows two search boxes, one is title/artist search box, and the other is genre search box. And the clicked tag will be shown under the boxes.
     2. A Result appear under the search boxes and tags. They will be sorted in order of popularity. The works whose genre includes the tag will be shown.
     
     Exceptions: None
@@ -323,9 +324,9 @@ On the other hand, our project implements easy-to-access and easy-to-use UIs, re
     feature
     
     1. The page shows two empty search boxes, one is for title, and the other is for genre tag. User can type text to search works. And no result will be shown.
-    2. If the user types text in the genre search box, genre tags contain the text will be shown under the box. Whenever the user clicks some genre tag, it moves to inside the genre search box. And the text will be disappeared.
+    2. If the user types text in the genre search box, genre tags contain the text will be shown under the box. Whenever the user clicks some genre tag, it moves to under the genre search box. And the text will be disappeared.
     3. The user can click the delete button on each genre tag to exclude it.
-    4. If there is at least one tag in the genre search box, several tags related with the tag will be shown under the box. The user can click them to add to search condition, or type new genre text to search other tags.
+    4. If there is at least one tag under the genre search box, several tags related with the tag will be shown under the clicked tags. The user can click them to add to search condition, or type new genre text to search other tags.
     5. Search results appear under the search boxes and tags. They will be sorted in order of popularity. 
         1. If user has title/artist input, the genre matching works whose title includes the text will be shown first, and the genre matching works whose artist name contains the text will be shown under them. 
         2. If user has no title/artist input but genre input, the works whose genre includes the tag will be shown.
