@@ -1058,14 +1058,6 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
     <td> Upload photo</td>
   </tr>
   <tr>
-    <td>Login</td>
-    <td>Log in and redirect to Main page</td>
-    <td>2</td>
-    <td>80</td>
-    <td>이승민</td>
-    <td></td>
-  </tr>
-  <tr>
     <td>Work detail</td>
     <td>Show work detail</td>
     <td>3</td>
@@ -1120,6 +1112,14 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
     <td>3</td>
     <td>120</td>
     <td>허수현</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Login</td>
+    <td>Log in and redirect to Main page</td>
+    <td>2</td>
+    <td>80</td>
+    <td>이승민</td>
     <td></td>
   </tr>
   <tr>
