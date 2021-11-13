@@ -1001,191 +1001,191 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 
 
 ## Implementation plan
-              
+                 
 <table>
 <thead>
-  <tr>
-    <th>Sprint<br>Manager</th>
-    <th>Page</th>
-    <th>Feature</th>
-    <th>Difficulties<br>(1-5)</th>
-    <th>Time<br>(min)</th>
-    <th>Person</th>
-    <th>Challenge</th>
-  </tr>
+<tr>
+<th>Sprint<br>Manager</th>
+<th>Page</th>
+<th>Feature</th>
+<th>Difficulties<br>(1-5)</th>
+<th>Time<br>(min)</th>
+<th>Person</th>
+<th>Challenge</th>
+</tr>
 </thead>
 <tbody>
-  <tr>
-    <td rowspan="4">2</td>
-    <td>-</td>
-    <td>Complete backend base settings. (models, urls, etc.)</td>
-    <td>5</td>
-    <td>200</td>
-    <td>허수현, 이승민</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>-</td>
-    <td>Complete frontend base settings.<br>(dir settings, redux, etc.)</td>
-    <td>5</td>
-    <td>200</td>
-    <td>김경서, 박재현</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>App</td>
-    <td>Each link  in nav bar redirect to each page (ex: Main =&gt; Main page)</td>
-    <td>4</td>
-    <td>160</td>
-    <td>김경서</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td rowspan="8">3</td>
-    <td>Register</td>
-    <td>Register and redirect to Login page</td>
-    <td>4</td>
-    <td>160</td>
-    <td>이승민</td>
-    <td> Upload photo</td>
-  </tr>
-  <tr>
-    <td>Main</td>
-    <td>See recommended webtoons with comprehensive filter</td>
-    <td>3</td>
-    <td>120</td>
-    <td>김경서</td>
-    <td> </td>
-  </tr>
-  <tr>
-    <td>Work detail</td>
-    <td>Show work detail</td>
-    <td>3</td>
-    <td>120</td>
-    <td>김경서</td>
-    <td> </td>
-  </tr>
-  <tr>
-    <td>Work detail</td>
-    <td>Redirect to the webpage of webtoon</td>
-    <td>1</td>
-    <td>40</td>
-    <td>김경서</td>
-    <td> </td>
-  </tr>
-  <tr>
-    <td>Work detail</td>
-    <td>Add Review to work</td>
-    <td>2</td>
-    <td>80</td>
-    <td>김경서</td>
-    <td> </td>
-  </tr>
-  <tr>
-    <td>Search </td>
-    <td>Search in "Search" page </td>
-    <td>5</td>
-    <td>200</td>
-    <td>박재현</td>
-    <td> </td>
-  </tr>
-  <tr>
-    <td>Board</td>
-    <td>Show recommendation board</td>
-    <td>4</td>
-    <td>160</td>
-    <td>허수현</td>
-    <td> </td>
-  </tr>
-  <tr>
-    <td>App</td>
-    <td>User Info dropdown in nav bar</td>
-    <td>2</td>
-    <td>80</td>
-    <td>김경서</td>
-    <td>Show or hide dropdown when user moves cursor</td>
-  </tr>
-  <tr>
-    <td rowspan="9">4</td>
-    <td>My Reviews</td>
-    <td>See reviews that user wrote </td>
-    <td>3</td>
-    <td>120</td>
-    <td>허수현</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Login</td>
-    <td>Log in and redirect to Main page</td>
-    <td>2</td>
-    <td>80</td>
-    <td>이승민</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Recommendation</td>
-    <td>See recommended webtoons with user-based filter</td>
-    <td>4</td>
-    <td>160</td>
-    <td>김경서,<br>박재현</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td> App</td>
-    <td>Search with search box in nav bar</td>
-    <td>3</td>
-    <td>120</td>
-    <td>김경서, 박재현</td>
-    <td> </td>
-  </tr>
-  <tr>
-    <td>My Reviews, Work Detail</td>
-    <td>Modify review </td>
-    <td>2</td>
-    <td>80</td>
-    <td>허수현, 김경서</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td> My Page</td>
-    <td>See My Account information</td>
-    <td>3</td>
-    <td>120</td>
-    <td>이승민</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td> Account Setting</td>
-    <td>Change user data</td>
-    <td>4</td>
-    <td>160</td>
-    <td>이승민,<br>박재현</td>
-    <td> Upload photo</td>
-  </tr>
-  <tr>
-    <td>My Reviews, Work Detail</td>
-    <td>Delete review</td>
-    <td>1</td>
-    <td>40</td>
-    <td>허수현, 김경서</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Work Detail, Board</td>
-    <td>Give 'Likes' to review</td>
-    <td>1</td>
-    <td>40</td>
-    <td>허수현, 김경서</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Work Detail, Board</td>
-    <td>Cancel 'Likes' to review</td>
-    <td>1</td>
-    <td>40</td>
-    <td>허수현, 김경서</td>
-    <td></td>
-  </tr>
+<tr>
+<td rowspan="4">2</td>
+<td>-</td>
+<td>Complete backend base settings. (models, urls, etc.)</td>
+<td>5</td>
+<td>200</td>
+<td>허수현, 이승민</td>
+<td></td>
+</tr>
+<tr>
+<td>-</td>
+<td>Complete frontend base settings.<br>(dir settings, redux, etc.)</td>
+<td>5</td>
+<td>200</td>
+<td>김경서, 박재현</td>
+<td></td>
+</tr>
+<tr>
+<td>App</td>
+<td>Each link  in nav bar redirect to each page (ex: Main => Main page)</td>
+<td>4</td>
+<td>160</td>
+<td>김경서</td>
+<td></td>
+</tr>
+<tr>
+<td>Main</td>
+<td>See recommended webtoons with comprehensive filter</td>
+<td>3</td>
+<td>120</td>
+<td>김경서</td>
+<td> </td>
+</tr>
+<tr>
+<td rowspan="8">3</td>
+<td>Register</td>
+<td>Register and redirect to Login page</td>
+<td>4</td>
+<td>160</td>
+<td>이승민</td>
+<td> Upload photo</td>
+</tr>
+<tr>
+<td>Login</td>
+<td>Log in and redirect to Main page</td>
+<td>2</td>
+<td>80</td>
+<td>이승민</td>
+<td></td>
+</tr>
+<tr>
+<td>Work detail</td>
+<td>Show work detail</td>
+<td>3</td>
+<td>120</td>
+<td>김경서</td>
+<td> </td>
+</tr>
+<tr>
+<td>Work detail</td>
+<td>Redirect to the webpage of webtoon</td>
+<td>1</td>
+<td>40</td>
+<td>김경서</td>
+<td> </td>
+</tr>
+<tr>
+<td>Work detail</td>
+<td>Add Review to work</td>
+<td>2</td>
+<td>80</td>
+<td>김경서</td>
+<td> </td>
+</tr>
+<tr>
+<td>Search </td>
+<td>Search in "Search" page </td>
+<td>5</td>
+<td>200</td>
+<td>박재현</td>
+<td> </td>
+</tr>
+<tr>
+<td>Board</td>
+<td>Show recommendation board</td>
+<td>4</td>
+<td>160</td>
+<td>허수현</td>
+<td> </td>
+</tr>
+<tr>
+<td>App</td>
+<td>User Info dropdown in nav bar</td>
+<td>2</td>
+<td>80</td>
+<td>김경서</td>
+<td>Show or hide dropdown when user moves cursor</td>
+</tr>
+<tr>
+<td rowspan="9">4</td>
+<td>My Reviews</td>
+<td>See reviews that user wrote </td>
+<td>3</td>
+<td>120</td>
+<td>허수현</td>
+<td></td>
+</tr>
+<tr>
+<td>Recommendation</td>
+<td>See recommended webtoons with user-based filter</td>
+<td>4</td>
+<td>160</td>
+<td>김경서,<br>박재현</td>
+<td></td>
+</tr>
+<tr>
+<td> App</td>
+<td>Search with search box in nav bar</td>
+<td>3</td>
+<td>120</td>
+<td>김경서, 박재현</td>
+<td> </td>
+</tr>
+<tr>
+<td>My Reviews, Work Detail</td>
+<td>Modify review </td>
+<td>2</td>
+<td>80</td>
+<td>허수현, 김경서</td>
+<td></td>
+</tr>
+<tr>
+<td> My Page</td>
+<td>See My Account information</td>
+<td>3</td>
+<td>120</td>
+<td>이승민</td>
+<td></td>
+</tr>
+<tr>
+<td> Account Setting</td>
+<td>Change user data</td>
+<td>4</td>
+<td>160</td>
+<td>이승민,<br>박재현</td>
+<td> Upload photo</td>
+</tr>
+<tr>
+<td>My Reviews, Work Detail</td>
+<td>Delete review</td>
+<td>1</td>
+<td>40</td>
+<td>허수현, 김경서</td>
+<td></td>
+</tr>
+<tr>
+<td>Work Detail, Board</td>
+<td>Give 'Likes' to review</td>
+<td>1</td>
+<td>40</td>
+<td>허수현, 김경서</td>
+<td></td>
+</tr>
+<tr>
+<td>Work Detail, Board</td>
+<td>Cancel 'Likes' to review</td>
+<td>1</td>
+<td>40</td>
+<td>허수현, 김경서</td>
+<td></td>
+</tr>
 </tbody>
 </table>
    
