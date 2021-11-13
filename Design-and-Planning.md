@@ -961,7 +961,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 	"title" : String,
 	"content" : String,
 	"score" : String,
-	"like" : Int,
+	"likes" : Int,
 	"work" : { // SimpleWork
 		"id" : Int,
 		"title" : String,
@@ -973,7 +973,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 			"name" : String
 		}
 	},
-	"user" : { // SimpleUser
+	"author" : { // SimpleUser
 		"id" : Int,
 		"username" : String,
 		"email" : String,
