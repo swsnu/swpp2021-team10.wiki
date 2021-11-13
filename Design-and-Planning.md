@@ -1033,14 +1033,6 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
     <td></td>
   </tr>
   <tr>
-    <td>App</td>
-    <td>Each link  in nav bar redirect to each page (ex: Main =&gt; Main page)</td>
-    <td>4</td>
-    <td>160</td>
-    <td>김경서</td>
-    <td></td>
-  </tr>
-  <tr>
     <td rowspan="8">3</td>
     <td>Register</td>
     <td>Register and redirect to Login page</td>
@@ -1048,6 +1040,14 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
     <td>160</td>
     <td>이승민</td>
     <td> Upload photo</td>
+  </tr>
+  <tr>
+    <td>App</td>
+    <td>Each link  in nav bar redirect to each page (ex: Main =&gt; Main page)</td>
+    <td>4</td>
+    <td>160</td>
+    <td>김경서</td>
+    <td></td>
   </tr>
   <tr>
     <td>Main</td>
