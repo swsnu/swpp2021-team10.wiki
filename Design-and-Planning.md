@@ -6,7 +6,8 @@ Rev.1.2. 2021-11-10 changes on tags & /works/search backend api design
 Rev.1.3. 2021-11-11 changes on classname of frontend design, changes on /works/id & /works/main backend api  
 Rev.1.4. 2021-11-13 adding on API - users email & username duplication check & works & tags  
 Rev.1.5. 2021-11-13 changes on redundant callbacks of components   
-Rev.1.6. 2021-11-17 changes on sprint manager table
+Rev.1.6. 2021-11-17 changes on sprint manager table  
+Rev.1.7. 2021-11-20 a change on API - post works/id/reviews/
    
 ## Members   
 김경서, 박재현, 이승민, 허수현   
@@ -321,7 +322,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
   <tr>
     <td class="tg-0lax">/works/{work_id}/reviews/</td>
     <td class="tg-0lax">Get reviews written<br>to specific work</td>
-    <td class="tg-0lax">X</td>
+    <td class="tg-0lax">Post review written<br>to specific work</td>
     <td class="tg-0lax">X</td>
     <td class="tg-0lax">X</td>
   </tr>
