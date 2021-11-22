@@ -8,6 +8,7 @@ Rev.1.4. 2021-11-13 adding on API - users email & username duplication check & w
 Rev.1.5. 2021-11-13 changes on redundant callbacks of components   
 Rev.1.6. 2021-11-17 changes on sprint manager table  
 Rev.1.7. 2021-11-20 a change on API - get & post works/id/reviews/
+Rev.1.8. 2021-11-22 changes on API - change 'image' to 'picture' in every api and 'user' to 'author' in review
    
 ## Members   
 김경서, 박재현, 이승민, 허수현   
@@ -395,7 +396,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             	"id" : Int,
             	"username" : String,
             	"email" : String,
-            	"profile_image" : String?
+            	"profile_picture" : String?
             }
             ```
             
@@ -407,7 +408,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
         	"username" : String,
         	"email" : String,
         	"password" : String (8자 이상),
-        	"profile_image" : String?,
+        	"profile_picture" : String?,
         	"tags" : List<Int>? (tag_id)
         }
         ```
@@ -420,7 +421,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             	"id" : Int,
             	"username" : String,
             	"email" : String,
-            	"profile_image" : String?
+            	"profile_picture" : String?
             }
             ```
             
@@ -433,7 +434,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             	"id" : Int,
             	"username" : String,
             	"email" : String,
-            	"profile_image" : String?
+            	"profile_picture" : String?
             }
             ```
             
@@ -446,7 +447,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             	"id" : Int,
             	"username" : String,
             	"email" : String,
-            	"profile_image" : String?,
+            	"profile_picture" : String?,
             	"tags" : [
             		{ // Tag
             			"id" : Int,
@@ -471,7 +472,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             		"work" : { // SimpleWork
             			"id" : Int,
             			"title" : String,
-            			"thumbnail_image" : String?,
+            			"thumbnail_picture" : String?,
             			"platform_id" : Int,
             			"year" : Int,
             			"artist" : { // Artist
@@ -479,11 +480,11 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             				"name" : String
             			}
             		},
-            		"user" : { // SimpleUser
+            		"author" : { // SimpleUser
             			"id" : Int,
             			"username" : String,
             			"email" : String,
-            			"profile_image" : String
+            			"profile_picture" : String
             		}
             	},
             ]
@@ -496,7 +497,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
         {
         	"username" : String?,
         	"password" : String? (8자 이상),
-        	"profile_image" : String?,
+        	"profile_picture" : String?,
         	"tags" : List<Int>? (tag_id)
         }
         ```
@@ -509,7 +510,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
         	"id" : Int,
         	"username" : String,
         	"email" : String,
-        	"profile_image" : String?,
+        	"profile_picture" : String?,
         	"tags" : [
         		{ // Tag
         			"id" : Int,
@@ -556,7 +557,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             	"title" : String,
             	"description" : String,
             	"link" : String,
-            	"thumbnail_image" : String,
+            	"thumbnail_picture" : String,
             	"platform_id" : Int,
             	"year" : Int,
             	"score_avg" : Float,
@@ -626,7 +627,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             		"year" : Int,
             		"artists" : String[] // artist names
             	},
-            	"user" : { // SimpleUser
+            	"author" : { // SimpleUser
             		"id" : Int,
             		"username" : String,
             		"email" : String,
@@ -674,7 +675,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             				{ // SimpleWork
             					"id" : Int,
             					"title" : String,
-            					"thumbnail_image" : String,
+            					"thumbnail_picture" : String,
             					"platform_id" : Int,
             					"year" : Int,
             					"completion" : Bool,
@@ -736,7 +737,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             	"work" : { // SimpleWork
             		"id" : Int,
             		"title" : String,
-            		"thumbnail_image" : String?,
+            		"thumbnail_picture" : String?,
             		"platform_id" : Int,
             		"year" : Int,
             		"artist" : { // Artist
@@ -744,11 +745,11 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             			"name" : String
             		}
             	},
-            	"user" : { // SimpleUser
+            	"author" : { // SimpleUser
             		"id" : Int,
             		"username" : String,
             		"email" : String,
-            		"profile_image" : String
+            		"profile_picture" : String
             	}
             }
             ```
@@ -777,7 +778,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             	"work" : { // SimpleWork
             		"id" : Int,
             		"title" : String,
-            		"thumbnail_image" : String?,
+            		"thumbnail_picture" : String?,
             		"platform_id" : Int,
             		"year" : Int,
             		"artist" : { // Artist
@@ -785,11 +786,11 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             			"name" : String
             		}
             	},
-            	"user" : { // SimpleUser
+            	"author" : { // SimpleUser
             		"id" : Int,
             		"username" : String,
             		"email" : String,
-            		"profile_image" : String
+            		"profile_picture" : String
             	}
             }
             ```
@@ -812,7 +813,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             		"work" : { // SimpleWork
             			"id" : Int,
             			"title" : String,
-            			"thumbnail_image" : String?,
+            			"thumbnail_picture" : String?,
             			"platform_id" : Int,
             			"year" : Int,
             			"artist" : { // Artist
@@ -820,11 +821,11 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             				"name" : String
             			}
             		},
-            		"user" : { // SimpleUser
+            		"author" : { // SimpleUser
             			"id" : Int,
             			"username" : String,
             			"email" : String,
-            			"profile_image" : String
+            			"profile_picture" : String?
             		}
             	},
             ]
@@ -868,7 +869,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 	"id" : Int,
 	"username" : String,
 	"email" : String,
-	"profile_image" : String?
+	"profile_picture" : String?
 }
 ```
 
@@ -879,7 +880,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 	"id" : Int,
 	"username" : String,
 	"email" : String,
-	"profile_image" : String?,
+	"profile_picture" : String?,
 	"tags" : [
 		{ // Tag
 			"id" : Int,
@@ -904,7 +905,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 { // SimpleWork
 	"id" : Int,
 	"title" : String,
-	"thumbnail_image" : String,
+	"thumbnail_picture" : String,
 	"platform_id" : Int,
 	"year" : Int,
 	"artist" : { // Artist
@@ -949,7 +950,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 		{ // SimpleWork
 			"id" : Int,
 			"title" : String,
-			"thumbnail_image" : String?,
+			"thumbnail_picture" : String?,
 			"platform_id" : Int,
 			"year" : Int,
 			"artist" : { // Artist
@@ -973,7 +974,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 	"work" : { // SimpleWork
 		"id" : Int,
 		"title" : String,
-		"thumbnail_image" : String?,
+		"thumbnail_picture" : String?,
 		"platform_id" : Int,
 		"year" : Int,
 		"artist" : { // Artist
@@ -985,7 +986,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 		"id" : Int,
 		"username" : String,
 		"email" : String,
-		"profile_image" : String
+		"profile_picture" : String
 	}
 }
 ```
