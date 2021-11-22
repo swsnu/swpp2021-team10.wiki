@@ -7,7 +7,7 @@ Rev.1.3. 2021-11-11 changes on classname of frontend design, changes on /works/i
 Rev.1.4. 2021-11-13 adding on API - users email & username duplication check & works & tags  
 Rev.1.5. 2021-11-13 changes on redundant callbacks of components   
 Rev.1.6. 2021-11-17 changes on sprint manager table  
-Rev.1.7. 2021-11-20 a change on API - get & post works/id/reviews/
+Rev.1.7. 2021-11-20 a change on API - get & post works/id/reviews/.  
 Rev.1.8. 2021-11-22 changes on API - change 'image' to 'picture' in every api and 'user' to 'author' in review
    
 ## Members   
