@@ -8,7 +8,8 @@ Rev.1.4. 2021-11-13 adding on API - users email & username duplication check & w
 Rev.1.5. 2021-11-13 changes on redundant callbacks of components   
 Rev.1.6. 2021-11-17 changes on sprint manager table  
 Rev.1.7. 2021-11-20 a change on API - get & post works/id/reviews/.  
-Rev.1.8. 2021-11-22 changes on API - change 'image' to 'picture' in every api and 'user' to 'author' in review
+Rev.1.8. 2021-11-22 changes on API - change 'image' to 'picture' in every api and 'user' to 'author' in review   
+Rev.1.9. 2021-11-27 remove redundant callbacks, rename some of callbacks of frontend design and relation
    
 ## Members   
 김경서, 박재현, 이승민, 허수현   
@@ -17,7 +18,7 @@ Rev.1.8. 2021-11-22 changes on API - change 'image' to 'picture' in every api an
 ![](https://ifh.cc/g/BmymIy.png)   
    
 ## Model   
-![](https://ifh.cc/g/DH9AeE.jpg)   
+![](https://ifh.cc/g/CLgdTD.jpg)   
    
 This is the structure of Django models the service will use.   
    
@@ -133,10 +134,10 @@ Below is the controller design.
 #### Frontend Components   
 There are components and subcomponents. In the below diagram, each JSX tag specification is in a form of {id} : {component name} for normal html elements in each Component and NavBar Subcomponent. On the other hand, it is in a form of {classname} : {component name} for the rest of Subcomponents in other (sub)component and normal html elements in each Subcomponent, since subcomponents can be reused many times in same page.   
    
-![](https://ifh.cc/g/GHUVNs.jpg)   
+![](https://ifh.cc/g/xGOIrX.jpg)   
    
 #### Frontend Relations   
-![](https://ifh.cc/g/pZsz1Y.jpg)   
+![](https://ifh.cc/g/SsucrX.jpg)   
    
 #### Frontend Algorithms   
 #### Components   
@@ -149,26 +150,20 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 - onClickLogout(): Logout the current logged in user and redirect to “Main” page.   
    
 #### 2. Main   
-- onClickWork(): Redirect to “Work Detail” page of clicked work.   
-- onClickWorksMore(): Show more work list if the user wants   
+- onClickWork(): Redirect to “Work Detail” page of clicked work.  
    
-#### 3. Search   
-- onChangeTitleArtist(): Change TitleArtist value of store to text of search-title-artist-input.   
-- onChangeGenre(): Change Genre value of store to tags in search-genre-search-window.   
-- onClickTagAdd(): Add genre tag into search filter.   
-- onClickTagDelete(): Remove genre tag from search filter.   
+#### 3. Search    
+- onAddTag(): Add genre tag into search filter.   
+- onDeleteTag(): Remove genre tag from search filter.   
 - onClickWork(): Redirect to “Work Detail” page of clicked work.   
-- onClickWorksMore(): Show more works result.   
    
 #### 4. WorkDetail     
 - onClickTag(): Redirect to “Search” page and add clicked tag into search filter.   
 - onClickReviewConfirm(): Submit inputs of WriteReview component.   
 - onClickReviewMore(): Show DetailReview component of clicked review.   
 - onClickReviewLike(): Increase number of ‘likes’ of clicked review.   
-- onClickReviewEdit(): Show WriteReview component of clicked review.   
-- onClickReviewDelete(): Remove selected review.   
-- onClickReviewSave(): Change object of edited review with input   
-- onClickReviewBack(): Cancel editing the review.   
+- onClickDeleteReview(): Remove selected review.   
+- onClickSaveReview(): Change object of edited review with input   
 - onScrollWorkDetail(): Scroll the window.   
    
 #### 5. Board   
@@ -179,7 +174,6 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
    
 #### 6. Recommendation   
 - onClickWork(): Redirect to “Work Detail” page of clicked work.   
-- onClickWorksMore(): Show more recommended works.   
    
 #### 7. Login   
 - onClickRegister(): Redirect to “Register” page.   
@@ -187,13 +181,12 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
    
 #### 8. Register   
 - onClickProfile(): Change register-profile-img.   
-- onClickUsernameDuplicateCheck(): Check if input in register-username-input is duplicated with others.   
-- onChangePassword(): Change password in store to register-password-input.   
-- onChangePasswordCheck(): Change password-check in store to register-password-check-input.   
-- onChangeGenre(): Show GenreSearchWindow component.   
-- onClickTagAdd(): Add genre tag into search filter.   
-- onClickTagDelete(): Remove genre tag from search filter.   
-- onClickSubmit(): Submit new user object.   
+- onCheckUsernameDup(): Check if input in register-username-input is duplicated with others.   
+- checkPasswordAccord(): Check if two password inputs accord to each other.    
+- checkEmailDup(): Check if input in register-email-input is duplicated with others.   
+- onAddTag(): Add genre tag into search filter.   
+- onDeleteTag(): Remove genre tag from search filter.   
+- submitRegisterData(): Submit new user object.   
    
 #### 9. My Reviews   
 - onClickWork(): Redirect to “Work Detail” page of clicked work.   
@@ -227,20 +220,26 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 - onClickMyPage(): Redirect to “MyPage” page.   
 - onClickLogout(): Logout the current logged in user and redirect to “Main” page.   
    
-#### 2. WorkObject   
+#### 2. WorkList   
+- onClickWorkObject(): Redirect to “Work Detail” page of clicked work.   
+- onClickMore(): Show more works.   
+   
+#### 3. Workinfo    
+- onClickTagBody(): Redirect to “Search” page and add clicked tag into search filter.   
+   
+#### 4. WriteReview   
+- onClickConfirm(): Submit inputs of WriteReview component.   
+   
+#### 5. DetailReview   
+- onClickReviewMore(): Show DetailReview component of clicked review.   
+- onClickLike(): Increase number of ‘likes’ of clicked review.   
+- onClickEdit(): Show WriteReview component of clicked review.   
+- onClickDelete(): Remove selected review.   
+- onClickSave(): Change object of edited review with input   
+- onClickBack(): Cancel editing the review.   
+   
+#### 6. BoardReview   
 - onClickWork(): Redirect to “Work Detail” page of clicked work.   
-   
-#### 3. WorkList   
-- onClickWork(): Redirect to “Work Detail” page of clicked work.   
-- onClickWorksMore(): Show more works.   
-   
-#### 4. Workinfo    
-- onClickTag(): Redirect to “Search” page and add clicked tag into search filter.   
-   
-#### 5. WriteReview   
-- onClickReviewConfirm(): Submit inputs of WriteReview component.   
-   
-#### 6. DetailReview   
 - onClickReviewMore(): Show DetailReview component of clicked review.   
 - onClickReviewLike(): Increase number of ‘likes’ of clicked review.   
 - onClickReviewEdit(): Show WriteReview component of clicked review.   
@@ -248,19 +247,9 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 - onClickReviewSave(): Change object of edited review with input   
 - onClickReviewBack(): Cancel editing the review.   
    
-#### 7. BoardReview   
-- onClickWork(): Redirect to “Work Detail” page of clicked work.   
-- onClickReviewMore(): Show DetailReview component of clicked review.   
-- onClickReviewLike(): Increase number of ‘likes’ of clicked review.   
-- onClickReviewEdit(): Show WriteReview component of clicked review.   
-- onClickReviewDelete(): Remove selected review.   
-- onClickReviewSave(): Change object of edited review with input   
-- onClickReviewBack(): Cancel editing the review.   
-   
-#### 8. GenreSearchWindow   
-- onClickTagDelete(): Remove genre tag from search filter.   
-- onClickTagAdd(): Add genre tag into search filter.   
-- onChangeGenre(): Show GenreSearchWindow component.   
+#### 7. TagSearchWindow   
+- onClickDeleteTag(): Remove genre tag from search filter.   
+- onClickAddTag(): Add genre tag into search filter.   
    
 ## Backend Design   
 ### Restful APIs   
