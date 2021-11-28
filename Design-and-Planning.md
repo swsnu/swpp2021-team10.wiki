@@ -9,7 +9,7 @@ Rev.1.5. 2021-11-13 changes on redundant callbacks of components
 Rev.1.6. 2021-11-17 changes on sprint manager table  
 Rev.1.7. 2021-11-20 a change on API - get & post works/id/reviews/.  
 Rev.1.8. 2021-11-22 changes on API - change 'image' to 'picture' in every api and 'user' to 'author' in review   
-Rev.1.9. 2021-11-27 remove redundant callbacks, rename some of callbacks of frontend design and relation
+Rev.1.9. 2021-11-27 remove redundant callbacks, rename some of callbacks of frontend design and relation, a change on API - post reviews/board/, post reviews/:id/like/, post reviews/:id/unlike/.  
    
 ## Members   
 김경서, 박재현, 이승민, 허수현   
@@ -743,7 +743,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             }
             ```
             
-- PATCH /reviews/{review_id}/
+- PUT /reviews/{review_id}/
     - Request
         
         ```json
@@ -815,7 +815,8 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             			"username" : String,
             			"email" : String,
             			"profile_picture" : String?
-            		}
+            		},
+            		"clickedLike": Boolean
             	},
             ]
             ```
