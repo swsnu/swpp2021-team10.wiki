@@ -10,6 +10,7 @@ Rev.1.6. 2021-11-17 changes on sprint manager table
 Rev.1.7. 2021-11-20 a change on API - get & post works/id/reviews/.  
 Rev.1.8. 2021-11-22 changes on API - change 'image' to 'picture' in every api and 'user' to 'author' in review   
 Rev.1.9. 2021-11-27 remove redundant callbacks, rename some of callbacks of frontend design and relation, a change on API - post reviews/board/, post reviews/:id/like/, post reviews/:id/unlike/.  
+Rev.1.10. 2021-12-02 a change on API - user/login/.   
    
 ## Members   
 김경서, 박재현, 이승민, 허수현   
@@ -385,7 +386,13 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             	"id" : Int,
             	"username" : String,
             	"email" : String,
-            	"profile_picture" : String?
+            	"profile_picture" : String?,
+                "tags" : [
+            		{ // Tag
+            			"id" : Int,
+            			"name" : String
+            		},
+            	]
             }
             ```
             
