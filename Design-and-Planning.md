@@ -9,8 +9,9 @@ Rev.1.5. 2021-11-13 changes on redundant callbacks of components
 Rev.1.6. 2021-11-17 changes on sprint manager table  
 Rev.1.7. 2021-11-20 a change on API - get & post works/id/reviews/.  
 Rev.1.8. 2021-11-22 changes on API - change 'image' to 'picture' in every api and 'user' to 'author' in review   
-Rev.1.9. 2021-11-27 remove redundant callbacks, rename some of callbacks of frontend design and relation, a change on API - post reviews/board/, post reviews/:id/like/, post reviews/:id/unlike/.  
+Rev.1.9. 2021-11-27 remove redundant callbacks, a change on API - post reviews/board/, post reviews/:id/like/, post reviews/:id/unlike/.  
 Rev.1.10. 2021-12-02 a change on API - users/login/.   
+Rev.1.11. 2021-12-14 reflect changes of callbacks and features of frontend components during development   
    
 ## Members   
 김경서, 박재현, 이승민, 허수현   
@@ -46,7 +47,7 @@ Below is the interface for view design.
 In every page, there is a navigation bar with ‘Connectoon’, ‘Recommendation’, ‘Board’, ‘Search’, ‘Quick Search box’, and ‘Login’ or ‘username’.   
 - ‘Connectoon’ Link redirects to Main page   
 - ‘Recommendation’ Link redirects to Custom recommendation page   
-- ‘Board’ Link redirects to Recommendation board page   
+- ‘Board’ Link redirects to Board page   
 - ‘Search’ Link redirects to Search page   
 - ‘Quick Search box’ redirects to Search page when it gets input   
 - ‘Login’ redirects to Login page   
@@ -67,7 +68,7 @@ In every page, there is a navigation bar with ‘Connectoon’, ‘Recommendatio
 ㅤㅤㅤㅤ- The ‘confirm-button’ is disabled when at least one of the input is empty   
 ㅤㅤㅤㅤ- When the user clicks ‘confirm-button’, the user’s review is uploaded   
 - If the user wrote the review, show   
-ㅤㅤ- By clicking Edit/Delete button, user can change the review   
+ㅤㅤ- By clicking edit/delete-button, user can change the review   
 - Show Number of reviews, average score of reviews, and the list of ‘Detail Review’ of other users   
 ㅤㅤ- The user can click like-button to any review he/she likes   
 ㅤㅤ- The user can cancel the “Like” by clicking the like-button again   
@@ -84,14 +85,13 @@ In every page, there is a navigation bar with ‘Connectoon’, ‘Recommendatio
 ㅤㅤ- The user can see the result of each input: title match result, author match result, and genre match result of WorksRows will be shown below.   
    
 #### 4. Custom recommendation page(‘/recommendation’)   
-- Show genre-based recommendation WorksRow if logged in   
+- Show genre-based recommendation and review-based recommendation work lists if logged in   
 - Redirect to Login page if not logged in   
    
-#### 5. Recommendation board page('/board')   
+#### 5. Board page('/board')   
 - Show BoardReview of recently added reviews which have Likes more than 10   
-   
-ㅤㅤ- When the user clicks see-more-button, the user can see the remaining content   
-ㅤㅤ- When the user clicks the review, the user is redirected to its corresponding work page   
+- When the user clicks the review, the user is redirected to its corresponding work page   
+- The user can change the review by edit/delete-button, if he/she wrote the review
    
 #### 6. Login('/login')   
 - Show input boxes of email and password   
@@ -103,13 +103,13 @@ In every page, there is a navigation bar with ‘Connectoon’, ‘Recommendatio
 - Show image and image-add button which shows new popup to add image   
 - Show input of favorite genre and ‘genre search window’   
 - The user clicks submit button   
-ㅤㅤ- If dup checked, inputs are not empty and pw checked, user is registered   
+ㅤㅤ- If email & username dups are checked, inputs are not empty and pw is checked, user is registered   
 ㅤㅤ- Else, alert pops up and says the reason user cannot register   
    
 #### 8. Mypage('/mypage')   
 - Show user’s profile image, username, email, and favorite genre tags   
 - Account Setting button redirects to Account setting page   
-- Shows works row of works reviewed   
+- Shows works row of works that user has reviewed   
    
 #### 9. Account setting page ('/mypage/account_settings')   
 - Show username in input box   
@@ -117,12 +117,13 @@ In every page, there is a navigation bar with ‘Connectoon’, ‘Recommendatio
 - Show image and image-add button which shows new popup to add image   
 - Show input of favorite genre and ‘genre search window’   
 - The user clicks submit button   
-ㅤㅤ- If dup checked, inputs are not empty and pw checked, user is registered   
-ㅤㅤ- Else, alert pops up and says the reason user cannot register   
+ㅤㅤ- If username dup is checked, inputs are not empty and pw is checked, user is registered   
+ㅤㅤ- Else, alert pops up and says the reason user cannot modify the user data   
    
-#### 10. My reviews page('/mypage/my_reviews')   
+#### 10. My reviews page('/myreviews')   
 - Show my boardReview of reviews user wrote   
-- User can edit/delete any reviews   
+- When the user clicks the review, the user is redirected to its corresponding work page   
+- The user can edit/delete any reviews   
    
 ## Controller   
 Below is the controller design.   
@@ -135,15 +136,19 @@ Below is the controller design.
 #### Frontend Components   
 There are components and subcomponents. In the below diagram, each JSX tag specification is in a form of {id} : {component name} for normal html elements in each Component and NavBar Subcomponent. On the other hand, it is in a form of {classname} : {component name} for the rest of Subcomponents in other (sub)component and normal html elements in each Subcomponent, since subcomponents can be reused many times in same page.   
    
-![](https://ifh.cc/g/xGOIrX.jpg)   
+![](https://ifh.cc/g/1EkaY2.jpg)   
    
 #### Frontend Relations   
-![](https://ifh.cc/g/SsucrX.jpg)   
+![](https://ifh.cc/g/VIocDH.jpg)   
    
 #### Frontend Algorithms   
 #### Components   
 #### 1. App      
-- onTriggerSearch(): Redirect to “Search” page with text in search-input.   
+- link(/main): Redirect to "Main" page   
+- link(/recommendation): Redirect to "Recommendation" page   
+- link(/board): Redirect to "Board" page   
+- link(/search): Redirect to "Search" page   
+- onClickSearchGlass(), onKeyPress(): Redirect to “Search” page with text in search-input.   
 - onClickLogin(): Redirect to “Login” page.   
 - onClickUsername(): Show a dropdown component.   
 - onClickMyReviews(): Redirect to “My Reviews” page.   
@@ -152,103 +157,97 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
    
 #### 2. Main   
 - onClickWork(): Redirect to “Work Detail” page of clicked work.  
+- onClickMore(): Show more works of specific topic when 'more' button is clicked.   
    
 #### 3. Search    
+- onSearch(): Request search result with text inputs and genre inputs.   
 - onAddTag(): Add genre tag into search filter.   
 - onDeleteTag(): Remove genre tag from search filter.   
 - onClickWork(): Redirect to “Work Detail” page of clicked work.   
+- onClickMore(): Show more works of searching topic when 'more' button is clicked.   
    
 #### 4. WorkDetail     
 - onClickTag(): Redirect to “Search” page and add clicked tag into search filter.   
-- onClickReviewConfirm(): Submit inputs of WriteReview component.   
-- onClickReviewMore(): Show DetailReview component of clicked review.   
-- onClickReviewLike(): Increase number of ‘likes’ of clicked review.   
-- onClickDeleteReview(): Remove selected review.   
-- onClickSaveReview(): Change object of edited review with input   
-- onScrollWorkDetail(): Scroll the window.   
+- onClickReviewConfirm(): Post review input from WriteReview component.   
+- onClickDeleteReview(): Delete the review that user wrote.   
+- onClickSaveReview(): Save changes on the review that user wrote.  
    
 #### 5. Board   
-- onClickWork(): Redirect to “Work Detail” page of clicked work.   
-- onClickReviewMore(): Show DetailReview component of clicked review.   
-- onClickReviewLike(): Increase number of ‘likes’ of clicked review.   
-- onScrollBoard(): Scroll the window.   
+- onClickReview(): Redirect to “Work Detail” page of the work of clicked review.   
+- onClickDeleteReview(): Delete the review that user wrote.   
+- onClickSaveReview(): Save changes on the review that user wrote.  
    
 #### 6. Recommendation   
 - onClickWork(): Redirect to “Work Detail” page of clicked work.   
+- onClickMore(): Show more works of recommendation topic when 'more' button is clicked.   
    
 #### 7. Login   
-- onClickRegister(): Redirect to “Register” page.   
+- link(/register): Redirect to "Register" page   
 - onClickSubmit(): Submit inputs of login-email-input and login-password-input.   
    
 #### 8. Register   
-- onClickProfile(): Change register-profile-img.   
-- onCheckUsernameDup(): Check if input in register-username-input is duplicated with others.   
 - checkPasswordAccord(): Check if two password inputs accord to each other.    
 - checkEmailDup(): Check if input in register-email-input is duplicated with others.   
+- onCheckUsernameDup(): Check if input in register-username-input is duplicated with others.   
 - onAddTag(): Add genre tag into search filter.   
 - onDeleteTag(): Remove genre tag from search filter.   
 - submitRegisterData(): Submit new user object.   
    
 #### 9. My Reviews   
-- onClickWork(): Redirect to “Work Detail” page of clicked work.   
-- onClickReviewMore(): Show DetailReview component of clicked review.   
-- onClickReviewLike(): Increase number of ‘likes’ of clicked review.   
-- onClickReviewEdit(): Show WriteReview component of clicked review.   
-- onClickReviewDelete(): Remove selected review.   
-- onClickReviewSave(): Change object of edited review with input.   
-- onClickReviewBack(): Cancel editing the review.   
+- onClickReview(): Redirect to “Work Detail” page of the work of clicked review.   
+- onClickDeleteReview(): Delete the review.   
+- onClickSaveReview(): Save changes on the review.  
    
 #### 10. Mypage   
+- onClickAccountSettings(): Redirect to “Account Settings” page.   
 - onClickTag(): Redirect to “Search” page and add clicked tag into search filter.   
 - onClickWork(): Redirect to “Work Detail” page of clicked work.   
-- onClickAccountSettings(): Redirect to “Account Settings” page.   
+- onClickMore(): Show more works that user wrote when 'more' button is clicked.   
    
 #### 11. AccountSettings   
-- onClickProfile(): Change setting-profile-img.   
-- onChangePassword(): Change password in store to register-password-input.   
-- onChangePasswordCheck(): Change password-check in store to register-password-check-input.   
-- onChangeGenre(): Show GenreSearchWindow component.   
-- onClickTagAdd(): Add genre tag into search filter.   
-- onClickTagDelete(): Remove genre tag from search filter.   
+- checkPasswordAccord(): Check if two password inputs accord to each other.    
+- onCheckUsernameDup(): Check if input in setting-username-input is duplicated with others.   
+- onAddTag(): Add genre tag into search filter.   
+- onDeleteTag(): Remove genre tag from search filter.   
+- submitRegisterData(): Submit edited user object.   
    
    
 #### Subcomponents   
 #### 1. NavBar   
-- onTriggerSearch(): Redirect to “Search” page with text in search-input.   
+- link(/main): Redirect to "Main" page   
+- link(/recommendation): Redirect to "Recommendation" page   
+- link(/board): Redirect to "Board" page   
+- link(/search): Redirect to "Search" page   
+- onClickSearchGlass(), onKeyPress(): Redirect to “Search” page with text in search-input.   
 - onClickLogin(): Redirect to “Login” page.   
 - onClickUsername(): Show a dropdown component.   
 - onClickMyReviews(): Redirect to “My Reviews” page.   
 - onClickMyPage(): Redirect to “MyPage” page.   
 - onClickLogout(): Logout the current logged in user and redirect to “Main” page.   
    
-#### 2. WorkList   
-- onClickWorkObject(): Redirect to “Work Detail” page of clicked work.   
-- onClickMore(): Show more works.   
-   
-#### 3. Workinfo    
+#### 2. Workinfo    
 - onClickTagBody(): Redirect to “Search” page and add clicked tag into search filter.   
    
-#### 4. WriteReview   
+#### 3. WriteReview   
 - onClickConfirm(): Submit inputs of WriteReview component.   
    
-#### 5. DetailReview   
-- onClickReviewMore(): Show DetailReview component of clicked review.   
+#### 4. DetailReview   
 - onClickLike(): Increase number of ‘likes’ of clicked review.   
+- onClickUnlike(): Decrease number of ‘likes’ of clicked review.   
 - onClickEdit(): Show WriteReview component of clicked review.   
 - onClickDelete(): Remove selected review.   
 - onClickSave(): Change object of edited review with input   
 - onClickBack(): Cancel editing the review.   
    
-#### 6. BoardReview   
-- onClickWork(): Redirect to “Work Detail” page of clicked work.   
-- onClickReviewMore(): Show DetailReview component of clicked review.   
+#### 5. BoardReview   
 - onClickReviewLike(): Increase number of ‘likes’ of clicked review.   
-- onClickReviewEdit(): Show WriteReview component of clicked review.   
-- onClickReviewDelete(): Remove selected review.   
-- onClickReviewSave(): Change object of edited review with input   
-- onClickReviewBack(): Cancel editing the review.   
+- onClickUnlike(): Decrease number of ‘likes’ of clicked review.   
+- onClickEdit(): Show WriteReview component of clicked review.   
+- onClickDelete(): Remove selected review.   
+- onClickSave(): Change object of edited review with input   
+- onClickBack(): Cancel editing the review.   
    
-#### 7. TagSearchWindow   
+#### 6. TagSearchWindow   
 - onClickDeleteTag(): Remove genre tag from search filter.   
 - onClickAddTag(): Add genre tag into search filter.   
    
