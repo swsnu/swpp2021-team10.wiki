@@ -354,15 +354,15 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
   </tr>  
   <tr>
     <td class="tg-0lax">/reviews/{review_id}/like/</td>
-    <td class="tg-0lax">Get reviews which<br>will be displayed at<br>board page</td>
     <td class="tg-0lax">X</td>
+    <td class="tg-0lax">Give Likes to <br>specific review</td>
     <td class="tg-0lax">X</td>
     <td class="tg-0lax">X</td>
   </tr> 
   <tr>
     <td class="tg-0lax">/reviews/{review_id}/unlike/</td>
-    <td class="tg-0lax">Get reviews which<br>will be displayed at<br>board page</td>
     <td class="tg-0lax">X</td>
+    <td class="tg-0lax">Cancel<br>Giving Likes to <br>specific review</td>
     <td class="tg-0lax">X</td>
     <td class="tg-0lax">X</td>
   </tr>
