@@ -338,7 +338,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
     <td class="tg-0lax">X</td>
   </tr>
   <tr>
-    <td class="tg-0pky" rowspan="2">Review</td>
+    <td class="tg-0pky" rowspan="4">Review</td>
     <td class="tg-0pky">/reviews/{review_id}/</td>
     <td class="tg-0pky">Get specific review</td>
     <td class="tg-0pky">X</td>
