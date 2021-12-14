@@ -840,7 +840,72 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             	},
             ]
             ```
+- POST /reviews/{review_id}/like/
+    - Response
+        - 200 OK
             
+            ```json
+            reviews : [
+            	{ // Review
+            		"id" : Int,
+            		"title" : String,
+            		"content" : String,
+            		"score" : String,
+            		"like" : Int,
+            		"work" : { // SimpleWork
+            			"id" : Int,
+            			"title" : String,
+            			"thumbnail_picture" : String?,
+            			"platform_id" : Int,
+            			"year" : Int,
+            			"artist" : { // Artist
+            				"id" : Int,
+            				"name" : String
+            			}
+            		},
+            		"author" : { // SimpleUser
+            			"id" : Int,
+            			"username" : String,
+            			"email" : String,
+            			"profile_picture" : String?
+            		},
+            		"clickedLike": Boolean
+            	},
+            ]
+            ```
+- POST /reviews/{review_id}/unlike/
+    - Response
+        - 200 OK
+            
+            ```json
+            reviews : [
+            	{ // Review
+            		"id" : Int,
+            		"title" : String,
+            		"content" : String,
+            		"score" : String,
+            		"like" : Int,
+            		"work" : { // SimpleWork
+            			"id" : Int,
+            			"title" : String,
+            			"thumbnail_picture" : String?,
+            			"platform_id" : Int,
+            			"year" : Int,
+            			"artist" : { // Artist
+            				"id" : Int,
+            				"name" : String
+            			}
+            		},
+            		"author" : { // SimpleUser
+            			"id" : Int,
+            			"username" : String,
+            			"email" : String,
+            			"profile_picture" : String?
+            		},
+            		"clickedLike": Boolean
+            	},
+            ]
+            ```
 
 ### tag
 
