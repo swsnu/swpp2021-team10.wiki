@@ -133,8 +133,7 @@ In every page, there is a navigation bar with ‘Connectoon’, ‘Recommendatio
 ## Controller   
 Below is the controller design.   
    
-![](https://ifh.cc/g/1PrABf.png)   
-![](https://ifh.cc/g/szHSq5.png)   
+![](https://ifh.cc/g/nRQ3dA.png)     
    
 ## Design Details   
 ### Frontend Design   
