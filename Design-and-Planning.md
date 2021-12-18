@@ -302,7 +302,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
     <td class="tg-0lax">X</td>
   </tr>
   <tr>
-    <td class="tg-0lax" rowspan="5">Work</td>
+    <td class="tg-0lax" rowspan="6">Work</td>
     <td class="tg-0lax">/works/{work_id}/</td>
     <td class="tg-0lax">Get specific work</td>
     <td class="tg-0lax">X</td>
@@ -333,6 +333,13 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
   <tr>
     <td class="tg-0lax">/works/search/</td>
     <td class="tg-0lax">Get works based on<br>search query<br>params</td>
+    <td class="tg-0lax">X</td>
+    <td class="tg-0lax">X</td>
+    <td class="tg-0lax">X</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">/works/{work_id}/image/</td>
+    <td class="tg-0lax">Call image transfer ML</td>
     <td class="tg-0lax">X</td>
     <td class="tg-0lax">X</td>
     <td class="tg-0lax">X</td>
@@ -679,7 +686,6 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             {
             	"worklists" : [
             		{ // WorkList
-            			"title" : String,
             			"works" : [
             				{ // SimpleWork
             					"id" : Int,
@@ -693,6 +699,7 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             				},
             			]
             		},
+            		"title" : String,
             	]
             }
             ```
@@ -728,6 +735,10 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
             	]
             }
             ```
+               
+- GET /works/{work_id}/image/
+    - Response
+        - 200 OK
             
 
 ### review
