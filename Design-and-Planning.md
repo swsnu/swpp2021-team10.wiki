@@ -11,7 +11,8 @@ Rev.1.7. 2021-11-20 a change on API - get & post works/id/reviews/.
 Rev.1.8. 2021-11-22 changes on API - change 'image' to 'picture' in every api and 'user' to 'author' in review   
 Rev.1.9. 2021-11-27 remove redundant callbacks, a change on API - post reviews/board/, post reviews/:id/like/, post reviews/:id/unlike/.  
 Rev.1.10. 2021-12-02 a change on API - users/login/.   
-Rev.1.11. 2021-12-14 reflect changes of callbacks and features of frontend components during development   
+Rev.1.11. 2021-12-14 reflect changes of callbacks and features of frontend components during development  
+Rev.2.0. 2021-12-18 apply changes on API 
    
 ## Members   
 김경서, 박재현, 이승민, 허수현   
@@ -260,13 +261,13 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
     <th class="tg-0pky">API</th>
     <th class="tg-0pky">GET</th>
     <th class="tg-0pky">POST</th>
-    <th class="tg-0pky">PUT(PATCH)</th>
+    <th class="tg-0pky">PUT</th>
     <th class="tg-0lax">DELETE</th>
   </tr>
 </thead>
 <tbody>
   <tr>
-    <td class="tg-0pky" rowspan="5">User</td>
+    <td class="tg-0pky" rowspan="9">User</td>
     <td class="tg-0pky">/users/login/</td>
     <td class="tg-0pky">X</td>
     <td class="tg-0pky">Log in</td>
@@ -281,6 +282,13 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
     <td class="tg-0lax">X</td>
   </tr>
   <tr>
+    <td class="tg-0pky">/users/logout/</td>
+    <td class="tg-0pky">X</td>
+    <td class="tg-0pky">Log out</td>
+    <td class="tg-0pky">X</td>
+    <td class="tg-0lax">X</td>
+  </tr>
+  <tr>
     <td class="tg-0pky">/users/{user_id}/</td>
     <td class="tg-0pky">Get specific user</td>
     <td class="tg-0pky">X</td>
@@ -288,16 +296,37 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
     <td class="tg-0lax">X</td>
   </tr>
   <tr>
-    <td class="tg-0lax">/users/me/</td>
-    <td class="tg-0lax">Get session user</td>
-    <td class="tg-0lax">X</td>
-    <td class="tg-0lax">(PATCH) Update<br>user data</td>
+    <td class="tg-0pky">/users/me/</td>
+    <td class="tg-0pky">Get session user</td>
+    <td class="tg-0pky">X</td>
+    <td class="tg-0pky">Update<br>user data</td>
     <td class="tg-0lax">X</td>
   </tr>
   <tr>
-    <td class="tg-0lax">/users/me/reviews/</td>
-    <td class="tg-0lax">Get reviews written<br>by session user</td>
+    <td class="tg-0pky">/users/me/reviews/</td>
+    <td class="tg-0pky">Get reviews written<br>by session user</td>
+    <td class="tg-0pky">X</td>
+    <td class="tg-0pky">X</td>
     <td class="tg-0lax">X</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">/users/dup/email/</td>
+    <td class="tg-0lax">X</td>
+    <td class="tg-0lax">Check email duplication</td>
+    <td class="tg-0lax">X</td>
+    <td class="tg-0lax">X</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">/users/dup/username/</td>
+    <td class="tg-0lax">X</td>
+    <td class="tg-0lax">Check username duplication</td>
+    <td class="tg-0lax">X</td>
+    <td class="tg-0lax">X</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">/users/me/toggle_transfer/</td>
+    <td class="tg-0lax">X</td>
+    <td class="tg-0lax">Toggle want_transferred</td>
     <td class="tg-0lax">X</td>
     <td class="tg-0lax">X</td>
   </tr>
