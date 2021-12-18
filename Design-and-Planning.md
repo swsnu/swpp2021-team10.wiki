@@ -20,7 +20,7 @@ Rev.1.11. 2021-12-14 reflect changes of callbacks and features of frontend compo
 ![](https://ifh.cc/g/BmymIy.png)   
    
 ## Model   
-![](https://ifh.cc/g/CLgdTD.jpg)   
+![](https://ifh.cc/g/xzA0hJ.jpg)   
    
 This is the structure of Django models the service will use.   
    
