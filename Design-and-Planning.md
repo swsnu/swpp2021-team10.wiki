@@ -141,10 +141,10 @@ Below is the controller design.
 #### Frontend Components   
 There are components and subcomponents. In the below diagram, each JSX tag specification is in a form of {id} : {component name} for normal html elements in each Component and NavBar Subcomponent. On the other hand, it is in a form of {classname} : {component name} for the rest of Subcomponents in other (sub)component and normal html elements in each Subcomponent, since subcomponents can be reused many times in same page.   
    
-![](https://user-images.githubusercontent.com/48858912/146626490-61dff46a-24b1-4073-a9ec-7dc5911460c2.jpg)   
+![](https://user-images.githubusercontent.com/48858912/146627479-c7ba2c82-f7c1-43d9-9d0c-b325adf64346.jpg)   
    
 #### Frontend Relations   
-![](https://user-images.githubusercontent.com/48858912/146626500-691dbfd3-a4a0-491e-ba5c-006b03b95259.jpg)   
+![](https://user-images.githubusercontent.com/48858912/146627483-cc952018-13f4-4321-bc09-82fd8be9a1a5.jpg)   
    
 #### Frontend Algorithms   
 #### Components   
