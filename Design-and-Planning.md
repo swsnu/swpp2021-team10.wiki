@@ -18,7 +18,7 @@ Rev.2.0. 2021-12-18 apply changes on API
 김경서, 박재현, 이승민, 허수현   
    
 ## System Architecture   
-![](https://ifh.cc/g/BmymIy.png)   
+![](https://user-images.githubusercontent.com/48858912/146626116-45910447-af70-4e72-9f04-bf455b6b2a77.jpg)   
    
 ## Model   
 ![](https://user-images.githubusercontent.com/48858912/146625561-0cb5f07f-932b-46e9-b67f-5922c70f5f4d.jpg)   
