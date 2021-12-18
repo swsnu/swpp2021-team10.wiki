@@ -54,6 +54,7 @@ In every page, there is a navigation bar with ‘Connectoon’, ‘Recommendatio
 - ‘Login’ redirects to Login page   
 - ‘username’ toggles down toggle bar. On toggle bar, there are ‘My Page’, ‘My Reviews’, ‘Logout’ buttons.    
 - ’My Page’ redirects to Mypage   
+- 'User Page' redirects to Userpage
 - ’My Reviews’ redirects to My reviews page   
 - ’Logout’ makes user log out, and redirects to Main page   
    
@@ -111,8 +112,11 @@ In every page, there is a navigation bar with ‘Connectoon’, ‘Recommendatio
 - Show user’s profile image, username, email, and favorite genre tags   
 - Account Setting button redirects to Account setting page   
 - Shows works row of works that user has reviewed   
+
+#### 9. Userpage('/users/:id')   
+- Show other user's profile image, username, email, and favorite genre tags   
    
-#### 9. Account setting page ('/mypage/account_settings')   
+#### 10. Account setting page ('/mypage/account_settings')   
 - Show username in input box   
 - Show new password, password check inputs   
 - Show image and image-add button which shows new popup to add image   
@@ -121,7 +125,7 @@ In every page, there is a navigation bar with ‘Connectoon’, ‘Recommendatio
 ㅤㅤ- If username dup is checked, inputs are not empty and pw is checked, user is registered   
 ㅤㅤ- Else, alert pops up and says the reason user cannot modify the user data   
    
-#### 10. My reviews page('/myreviews')   
+#### 11. My reviews page('/myreviews')   
 - Show my boardReview of reviews user wrote   
 - When the user clicks the review, the user is redirected to its corresponding work page   
 - The user can edit/delete any reviews   
@@ -137,10 +141,10 @@ Below is the controller design.
 #### Frontend Components   
 There are components and subcomponents. In the below diagram, each JSX tag specification is in a form of {id} : {component name} for normal html elements in each Component and NavBar Subcomponent. On the other hand, it is in a form of {classname} : {component name} for the rest of Subcomponents in other (sub)component and normal html elements in each Subcomponent, since subcomponents can be reused many times in same page.   
    
-![](https://ifh.cc/g/1EkaY2.jpg)   
+![](https://user-images.githubusercontent.com/48858912/146626490-61dff46a-24b1-4073-a9ec-7dc5911460c2.jpg)   
    
 #### Frontend Relations   
-![](https://ifh.cc/g/VIocDH.jpg)   
+![](https://user-images.githubusercontent.com/48858912/146626500-691dbfd3-a4a0-491e-ba5c-006b03b95259.jpg)   
    
 #### Frontend Algorithms   
 #### Components   
@@ -204,6 +208,9 @@ There are components and subcomponents. In the below diagram, each JSX tag speci
 - onClickTag(): Redirect to “Search” page and add clicked tag into search filter.   
 - onClickWork(): Redirect to “Work Detail” page of clicked work.   
 - onClickMore(): Show more works that user wrote when 'more' button is clicked.   
+
+#### 11. Userpage   
+- onClickTag(): Redirect to “Search” page and add clicked tag into search filter.   
    
 #### 11. AccountSettings   
 - checkPasswordAccord(): Check if two password inputs accord to each other.    
